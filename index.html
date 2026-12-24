@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Agriturismo Sabori Antigu, camere e cucina tipica a S'Anea Scoada</title>
+<meta name="description" content="Bozza non ufficiale. Agriturismo Sabori Antigu nel Sinis, comune di San Vero Milis: camere e cena su prenotazione, a 400 metri dalla prima spiaggia. Tel. 340 594 2720.">
+<meta name="theme-color" content="#2a6fc2">
+<link rel="icon" href="foto/logo.webp" type="image/webp">
+<link rel="preload" href="fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<p class="bozza">Bozza non ufficiale preparata da Mockly: non è il sito ufficiale dell'Agriturismo Sabori Antigu</p>
+
+<header class="testata">
+  <a class="logo" href="#inizio"><img src="foto/logo.webp" width="472" height="170" alt="Sabori Antigu, torna all'inizio"></a>
+  <nav class="voci" aria-label="Principale">
+    <a href="#camere">Camere</a><a href="#prezzi-mesi">Prezzi</a><a href="#cucina">Cucina</a><a href="#casa">Vigna e giardino</a><a href="#mare">Mare</a><a href="#dove">Come arrivare</a>
+  </nav>
+  <a class="bottone" href="tel:+393405942720" aria-label="Chiama 340 594 2720">Chiama</a>
+  <button class="bottone chiaro" type="button" id="apri-menu" aria-haspopup="dialog">Menu</button>
+</header>
+
+<dialog class="menu" id="menu" aria-label="Menu" tabindex="-1">
+  <button class="bottone chiaro" type="button" id="chiudi-menu">Chiudi</button>
+  <nav aria-label="Sezioni">
+    <a href="#camere">Camere</a>
+    <a href="#prezzi-mesi">Prezzi</a>
+    <a href="#cucina">Cucina</a>
+    <a href="#casa">Vigna e giardino</a>
+    <a href="#mare">Mare</a>
+    <a href="#dove">Come arrivare</a>
+  </nav>
+  <div class="prato">
+    <img src="foto/ulivi-1000.webp" width="1000" height="479" loading="lazy" alt="">
+    <a class="bottone" href="tel:+393405942720">Chiama 340 594 2720</a>
+  </div>
+</dialog>
+
+<main id="contenuto">
+  <section class="inizio" id="inizio">
+    <h1><span>Agriturismo</span> Sabori Antigu</h1>
+    <img src="foto/ulivi-1440.webp" srcset="foto/ulivi-1000.webp 1000w, foto/ulivi-1440.webp 1440w" sizes="(min-width:900px) 100vw, 900px" width="1440" height="690" fetchpriority="high" alt="Il prato dell'agriturismo con gli ulivi e, dietro, la vigna">
+    <a class="bottone" href="#richiesta">Chiedi una camera</a>
+  </section>
+
+  <p class="frase">Camere tra gli ulivi e la vigna, cucina con le verdure del nostro orto e la prima spiaggia a 400 metri. Siamo aperti dal 1° aprile al 30 settembre.</p>
+
+  <section id="camere">
+    <h2>Le camere</h2>
+    <p>Hanno tutte il soffitto in legno, il bagno privato, il climatizzatore, la TV e il frigobar. La doppia ha il letto matrimoniale, la tripla un letto in più, la quadrupla un letto a castello. L'auto la lasci nel nostro parcheggio.</p>
+    <div class="foto tre">
+      <img src="foto/camera-quadrupla-600.webp" width="600" height="403" loading="lazy" decoding="async" alt="Camera quadrupla con letto matrimoniale e letto a castello">
+      <img src="foto/camera-tripla-600.webp" width="600" height="403" loading="lazy" decoding="async" alt="Camera tripla con letto matrimoniale, letto singolo e scrittoio sotto la finestra">
+      <img src="foto/bagno-900.webp" width="900" height="600" loading="lazy" decoding="async" alt="Bagno con specchio rotondo e lavabo su mobile sospeso">
+    </div>
+
+    <div class="listino" id="prezzi-mesi">
+      <h3>Quanto costa</h3>
+      <p>Dipende dal mese. Tocca quello in cui vuoi venire.</p>
+      <fieldset class="mesi" id="mesi">
+        <legend class="nascosto">Mese</legend>
+        <label><input type="radio" name="mese" form="modulo" value="aprile" checked><span>Aprile</span></label>
+        <label><input type="radio" name="mese" form="modulo" value="maggio"><span>Maggio</span></label>
+        <label><input type="radio" name="mese" form="modulo" value="giugno"><span>Giugno</span></label>
+        <label><input type="radio" name="mese" form="modulo" value="luglio"><span>Luglio</span></label>
+        <label><input type="radio" name="mese" form="modulo" value="agosto"><span>Agosto</span></label>
+        <label><input type="radio" name="mese" form="modulo" value="settembre"><span>Settembre</span></label>
+      </fieldset>
+      <div class="prezzi" id="prezzi" aria-live="polite">
+        <div data-mese="aprile"><h3>Aprile</h3><ul><li><b>35 €</b><span>solo la camera</span></li><li><b>45 €</b><span>camera e colazione</span></li><li><b>75 €</b><span>camera, colazione e cena</span></li></ul></div>
+        <div data-mese="maggio"><h3>Maggio</h3><ul><li><b>35 €</b><span>solo la camera</span></li><li><b>45 €</b><span>camera e colazione</span></li><li><b>75 €</b><span>camera, colazione e cena</span></li></ul></div>
+        <div data-mese="giugno"><h3>Giugno</h3><ul><li><b>45 €</b><span>camera e colazione</span></li><li><b>80 €</b><span>camera, colazione e cena</span></li></ul></div>
+        <div data-mese="luglio"><h3>Luglio</h3><ul><li><b>85 €</b><span>camera, colazione e cena</span></li></ul></div>
+        <div data-mese="agosto"><h3>Agosto</h3><ul><li><b>90 €</b><span>camera, colazione e cena, dal 1° al 20</span></li><li><b>85 €</b><span>camera, colazione e cena, dal 21 al 31</span></li></ul></div>
+        <div data-mese="settembre"><h3>Settembre</h3><ul><li><b>45 €</b><span>camera e colazione</span></li><li><b>85 €</b><span>camera, colazione e cena, dal 1° al 15</span></li><li><b>80 €</b><span>camera, colazione e cena, dal 15 al 30</span></li></ul></div>
+      </div>
+      <p class="nota">Prezzi a persona al giorno, dal listino 2025, IVA esclusa. Fino a 3 anni i bambini hanno il 75% di sconto, da 4 a 14 anni il 30%. Per la prossima stagione chiedici conferma.</p>
+      <a class="bottone" href="#richiesta" data-scegli="camera">Chiedi una camera</a>
+    </div>
+  </section>
+
+  <section id="cucina">
+    <h2>La cucina</h2>
+    <p>Ogni giorno il menù cambia, di terra o di mare. Gnocchetti, ravioli e dolci li facciamo noi. Gran parte degli ingredienti viene dal nostro orto, il resto dalle aziende agricole qui intorno.</p>
+    <div class="tavola">
+      <img src="foto/carciofi-900.webp" srcset="foto/carciofi-480.webp 480w, foto/carciofi-900.webp 900w" sizes="(min-width:900px) 33vw, 50vw" width="900" height="1125" loading="lazy" decoding="async" alt="Cuori di carciofo puliti e stesi su un telo in cucina">
+      <div class="menu-cena">
+        <h3>La cena</h3>
+        <ul><li>Tre antipasti</li><li>Un primo</li><li>Un secondo</li><li>Il dolce</li><li>Acqua e digestivo</li></ul>
+        <p><b>Da 35 a 45 € a persona.</b> Il sabato c'è il maialetto arrosto. Prenota entro le 17:00.</p>
+        <a class="bottone" href="#richiesta" data-scegli="cena">Prenota la cena</a>
+      </div>
+      <img src="foto/brace-900.webp" srcset="foto/brace-480.webp 480w, foto/brace-900.webp 900w" sizes="(min-width:900px) 33vw, 50vw" width="900" height="1125" loading="lazy" decoding="async" alt="Il maialetto allo spiedo davanti alla brace">
+    </div>
+    <p>A colazione ci sono i nostri biscotti, le torte, le crostate e la marmellata di frutta di stagione, con miele e yogurt.</p>
+  </section>
+
+  <section id="casa">
+    <h2>La vigna e il giardino</h2>
+    <p>Davanti alla casa c'è l'orto, dietro ci sono più di 3000 viti e la cantina dove facciamo il nostro vino, Cantina Piras, IGT Isola dei Nuraghi. Intorno alle camere, 3000 metri quadri di prato tra pini e ulivi.</p>
+    <div class="foto mosaico">
+      <img src="foto/giardino-1440.webp" srcset="foto/giardino-800.webp 800w, foto/giardino-1440.webp 1440w" sizes="100vw" width="1440" height="810" loading="lazy" decoding="async" alt="Il prato all'ombra degli ulivi, accanto alla casa gialla">
+      <img src="foto/vigna-900.webp" srcset="foto/vigna-480.webp 480w, foto/vigna-900.webp 900w" sizes="50vw" width="900" height="900" loading="lazy" decoding="async" alt="Un filare della vigna con l'uva scura tra le foglie">
+      <img src="foto/vino-900.webp" srcset="foto/vino-480.webp 480w, foto/vino-900.webp 900w" sizes="50vw" width="900" height="1125" loading="lazy" decoding="async" alt="Una bottiglia di vino rosso Terre di Arenaria davanti al camino acceso">
+      <img src="foto/casa-975.webp" srcset="foto/casa-600.webp 600w, foto/casa-975.webp 975w" sizes="50vw" width="975" height="975" loading="lazy" decoding="async" alt="La casa con le luci accese, vista dalla vigna la sera">
+      <img src="foto/luna-900.webp" srcset="foto/luna-480.webp 480w, foto/luna-900.webp 900w" sizes="50vw" width="900" height="1125" loading="lazy" decoding="async" alt="Il giardino e la veranda di notte, con la luna">
+    </div>
+  </section>
+
+  <section id="mare">
+    <h2>Il mare</h2>
+    <p>Siamo a metà dei 40 km di costa del Sinis. La prima spiaggia è a 400 metri, le altre al massimo a 15 minuti d'auto.</p>
+    <img class="onda" src="foto/onda-1440.webp" width="1440" height="1800" loading="lazy" decoding="async" alt="Un'onda bassa sulla riva di Is Arutas">
+    <ul class="distanze">
+      <li><b>S'Anea Scoada</b> <span>la spiaggia con le falesie</span></li>
+      <li><b>Putzu Idu</b> <span>fondale basso, adatta ai bambini</span></li>
+      <li><b>Sa Mesa Longa e Capo Mannu</b> <span>per chi fa surf e windsurf</span></li>
+      <li><b>Is Arutas</b> <span>10 km a sud, con la sabbia di quarzo a chicchi come il riso</span></li>
+      <li><b>Tharros</b> <span>le rovine, a circa 20 km</span></li>
+    </ul>
+    <div class="foto due">
+      <img src="foto/spiaggia-600.webp" width="600" height="400" loading="lazy" decoding="async" alt="Acqua bassa e trasparente a S'Anea Scoada">
+      <img src="foto/falesie-600.webp" width="600" height="400" loading="lazy" decoding="async" alt="Le falesie chiare di S'Anea Scoada sul mare blu">
+    </div>
+  </section>
+
+  <section class="richiesta" id="richiesta">
+    <h2>Scrivici</h2>
+    <p>Dicci quando vieni e in quanti siete: il messaggio è già pronto, devi solo mandarlo. Se preferisci parlare, chiama il <a href="tel:+393405942720">340 594 2720</a>.</p>
+    <form id="modulo" novalidate>
+      <fieldset class="scelta">
+        <legend class="nascosto">Che cosa ti serve?</legend>
+        <label><input type="radio" name="cosa" value="camera" checked><span>Una camera</span></label>
+        <label><input type="radio" name="cosa" value="cena"><span>Solo la cena</span></label>
+      </fieldset>
+      <div class="campi">
+        <label><span id="et-arrivo">Arrivo</span><input type="date" name="arrivo"></label>
+        <label id="campo-partenza">Partenza<input type="date" name="partenza"></label>
+        <label>Adulti<select name="adulti"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+        <label>Bambini<select name="bambini"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+      </div>
+      <p class="avviso" id="avviso" role="status"></p>
+      <p class="messaggio" id="messaggio">Buongiorno, vorrei sapere se avete una camera libera per 2 adulti.</p>
+      <div class="azioni">
+        <a class="bottone" id="via-sms" href="sms:+393405942720">Manda un SMS</a>
+        <a class="bottone chiaro" id="via-mail" href="mailto:info@saboriantigu.it">Manda un'e-mail</a>
+      </div>
+    </form>
+  </section>
+
+  <section class="dove" id="dove">
+    <h2>Come arrivare</h2>
+    <address>Strada Provinciale 66, località S'Anea Scoada<br>09070 San Vero Milis (OR)</address>
+    <a class="bottone" href="https://www.google.com/maps/dir/?api=1&amp;destination=40.0078638,8.419379" target="_blank" rel="noopener">Indicazioni su Google Maps</a>
+    <img src="foto/viale-1440.webp" srcset="foto/viale-800.webp 800w, foto/viale-1440.webp 1440w" sizes="100vw" width="1440" height="1080" loading="lazy" decoding="async" alt="Il vialetto di pietra del giardino sotto due grandi ulivi">
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Agriturismo Sabori Antigu di Piero Piras. P.&nbsp;IVA&nbsp;01210640957<br>Le foto e il logo sono dell'agriturismo.</p>
+  <p><a href="tel:+393405942720">340 594 2720</a> <a href="mailto:info@saboriantigu.it">info@saboriantigu.it</a> <a href="https://www.instagram.com/agriturismo_saboriantigu/" target="_blank" rel="noopener">Instagram</a></p>
+</footer>
+<script src="script.js?v=7" defer></script>
+</body>
+</html>
