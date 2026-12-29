@@ -128,7 +128,7 @@ section > h2 + p { max-width: 38em; margin: clamp(16px, 2vw, 28px) auto 0; text-
 @media (min-width: 900px) { .onda { aspect-ratio: 16 / 9; } }
 
 /* Richiesta */
-main > .richiesta:not(.inizio) { padding-block: clamp(64px, 8vw, 128px); background: linear-gradient(var(--cielo-alto), #3f84cf); color: #fff; }
+main > .richiesta:not(.inizio) { padding-block: clamp(64px, 8vw, 128px); background: linear-gradient(var(--cielo-alto), #3373bd); color: #fff; }
 .richiesta > p { font-weight: 600; }
 .richiesta > p a { white-space: nowrap; display: inline-block; padding: 8px 0; }
 .richiesta :focus-visible { outline-color: #fff; }
